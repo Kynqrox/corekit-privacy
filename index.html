@@ -3,110 +3,278 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — CoreKit</title>
+  <title>Privacy Policy — CoreKit (com.kynqrox.corekit)</title>
+  <meta name="description" content="Official Privacy Policy for CoreKit — 100% Offline, Ad-Free Indian Finance, Slips, Khata, Notes & Daily Utility Toolkit." />
   <style>
     :root {
-      --bg: #0b0a1f;
-      --card: #131230;
-      --border: rgba(148, 163, 224, 0.22);
-      --text: #e2e8f0;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
+      --bg: #f6f8fc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --badge-bg: #dcfce7;
+      --badge-text: #166534;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+        --accent-soft: #172554;
+        --badge-bg: #052e16;
+        --badge-text: #86efac;
+      }
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at top right, #1e1b4b, var(--bg) 55%);
+      padding: 28px 16px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background: var(--bg);
       color: var(--text);
       line-height: 1.65;
-      padding: 28px 16px 48px;
     }
-    .wrap {
-      max-width: 760px;
+    .container {
+      max-width: 820px;
       margin: 0 auto;
+    }
+    .hero {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 32px 26px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      border-radius: 20px;
+      padding: 28px 26px;
+      margin-bottom: 20px;
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
     }
     .badge {
       display: inline-block;
       font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      background: rgba(56, 189, 248, 0.12);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      padding: 5px 12px;
+      letter-spacing: 0.2px;
+      padding: 4px 10px;
       border-radius: 999px;
-      margin-bottom: 12px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
     }
-    h1 { margin: 0 0 6px; font-size: 28px; color: #ffffff; }
-    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    .badge.alt {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+      letter-spacing: -0.3px;
+    }
+    .meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .summary-box {
+      margin-top: 18px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      font-size: 14.5px;
+    }
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
     h2 {
+      margin: 0 0 10px;
       font-size: 18px;
-      color: #ffffff;
-      margin: 24px 0 8px;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 6px;
+      color: var(--accent);
     }
-    p, li { color: var(--text); font-size: 15px; }
-    ul { padding-left: 20px; }
-    a { color: var(--accent); text-decoration: none; }
+    p {
+      margin: 0 0 10px;
+      font-size: 15px;
+    }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+      font-size: 14.8px;
+    }
+    li:last-child { margin-bottom: 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
     a:hover { text-decoration: underline; }
     footer {
-      margin-top: 28px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
+      text-align: center;
+      margin-top: 26px;
       font-size: 13px;
       color: var(--muted);
     }
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <div class="badge">100% Offline Utility</div>
-    <h1>Privacy Policy for CoreKit</h1>
-    <div class="meta">
-      Developer: Kynqrox &bull; Package ID: <code>com.kynqrox.corekit</code> &bull; Effective Date: December 26, 2026
-    </div>
+  <main class="container">
+    <header class="hero">
+      <div class="badge-row">
+        <span class="badge">100% Offline</span>
+        <span class="badge">Zero Ads &amp; Zero Trackers</span>
+        <span class="badge alt">No Internet Permission</span>
+      </div>
+      <h1>Privacy Policy — CoreKit</h1>
+      <p class="meta">
+        Package: <code>com.kynqrox.corekit</code> &bull; Version 1.2 &bull; Effective Date: December 31, 2026 &bull; Developer: Kynqrox
+      </p>
+      <div class="summary-box">
+        <strong>Plain-Language Summary:</strong> CoreKit does <strong>not</strong> collect, transmit, sell, or share any personal data. The app does not even request the Android <code>INTERNET</code> permission. Every calculation, GST slip, Khata record, note, voice memo, and receipt photo stays strictly on your device.
+      </div>
+    </header>
 
-    <p>
-      CoreKit ("we", "our", or "the app") is a 100% offline all-in-one utility application designed to respect your privacy. We do not collect, store, transmit, or share your personal data.
-    </p>
+    <section class="section">
+      <h2>1. Data Collection &amp; Offline-First Design</h2>
+      <p>
+        CoreKit operates completely offline. We do not run backend servers, user accounts, cloud databases, or remote analytics. All information you create inside the app—including GST invoices, Party Khata ledgers, Doodh/Maid Hisaab calendars, Rashan checklists, Gold estimates, Due Reminders, Notes, Voice Memos, Receipt Photos, and your optional UPI profile—is saved exclusively in private local storage on your Android device.
+      </p>
+    </section>
 
-    <h2>1. Data Collection &amp; Storage</h2>
-    <p>
-      CoreKit does <strong>not</strong> collect, track, or upload any personal information, calculations, GST/EMI entries, notes, QR code data, or voice recordings to external servers. All data you create stays strictly on your local device.
-    </p>
+    <section class="section">
+      <h2>2. Permissions Breakdown</h2>
+      <p>
+        CoreKit follows a strict minimum-permission policy. Optional permissions are requested only at runtime when you explicitly tap a feature that requires them:
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Requirement</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>INTERNET</code></td>
+            <td>Not Requested</td>
+            <td>CoreKit has zero network access; no data can be transmitted to external servers.</td>
+          </tr>
+          <tr>
+            <td><code>RECORD_AUDIO</code></td>
+            <td>Optional (On-Demand)</td>
+            <td>Used only when you tap Record in Voice Recorder or attach an offline <code>.m4a</code> voice memo to a Note or Slip. Audio stops/pauses automatically when the app moves to the background.</td>
+          </tr>
+          <tr>
+            <td><code>USE_BIOMETRIC</code></td>
+            <td>Optional</td>
+            <td>Used only if you enable the optional Privacy Lock (4-digit PIN + Biometric unlock). Verification runs strictly via Android's native Biometric API; CoreKit never reads or stores biometric templates.</td>
+          </tr>
+          <tr>
+            <td><code>POST_NOTIFICATIONS</code></td>
+            <td>Optional (On-Demand, Android 13+)</td>
+            <td>Used only when you schedule an offline Due-Date Reminder for EMI, Desi Byaj, Hisaab, or Khata dates.</td>
+          </tr>
+          <tr>
+            <td>Storage / Camera</td>
+            <td>Not Requested</td>
+            <td>Local JSON backups use Android Storage Access Framework (SAF), receipt attachments use the Android System Photo Picker, and sharing uses <code>FileProvider</code>.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
 
-    <h2>2. Permissions Used</h2>
-    <ul>
-      <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Used solely when you actively record audio inside the built-in Offline Voice Recorder. Recordings remain on your device unless you manually share or export them.</li>
-      <li><strong>Storage / Media Export:</strong> Used only when you explicitly export audio recordings (<code>.m4a</code>) or share calculation slips and QR cards.</li>
-    </ul>
+    <section class="section">
+      <h2>3. Local Backups &amp; User-Initiated Sharing</h2>
+      <ul>
+        <li><strong>Cloud Auto-Backup Disabled:</strong> CoreKit sets <code>android:allowBackup="false"</code> so your private notes, PIN lock settings, and financial ledgers are never silently copied to external cloud backup services.</li>
+        <li><strong>Manual Offline Backup:</strong> You can export and restore your own local <code>.json</code> backup file anytime via <em>Settings &rarr; Local Offline Backup</em>.</li>
+        <li><strong>Explicit Sharing Only:</strong> When you tap <em>Share PNG</em>, <em>Share PDF</em>, <em>Export CSV</em>, <em>Share Audio</em>, or <em>Direct Chat</em>, Android opens the standard system share sheet or external messaging app solely at your direct request.</li>
+      </ul>
+    </section>
 
-    <h2>3. Third-Party Services &amp; Analytics</h2>
-    <p>
-      CoreKit works completely offline and does not sell user data or include invasive third-party tracking SDKs.
-    </p>
+    <section class="section">
+      <h2>4. Third-Party Services, Ads &amp; Analytics</h2>
+      <p>
+        CoreKit contains <strong>zero advertisements</strong>, <strong>zero analytics SDKs</strong>, <strong>zero ad-tracking identifiers</strong>, and <strong>zero third-party data brokers</strong>.
+      </p>
+    </section>
 
-    <h2>4. Data Deletion</h2>
-    <p>
-      Because all data is stored locally on your phone, you can delete individual notes, recordings, or records anytime inside the app, or remove all data permanently by clearing app storage or uninstalling CoreKit.
-    </p>
+    <section class="section">
+      <h2>5. Google Play Data Safety Declaration</h2>
+      <ul>
+        <li><strong>Data Collected:</strong> None.</li>
+        <li><strong>Data Shared with Third Parties:</strong> None.</li>
+        <li><strong>Data Handling:</strong> 100% on-device local processing only.</li>
+      </ul>
+    </section>
 
-    <h2>5. Contact Us</h2>
-    <p>
-      If you have any questions about this Privacy Policy, contact us at:
-      <a href="mailto:Kynqrox@gmail.com">Kynqrox@gmail.com</a>
-    </p>
+    <section class="section">
+      <h2>6. Children's Privacy</h2>
+      <p>
+        Because CoreKit does not collect, store externally, or share any personal information from any user, it does not knowingly collect data from children under 13 or any other age group.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>7. Data Retention &amp; Deletion</h2>
+      <p>
+        You retain complete ownership of your local data. You can delete individual records, notes, voice memos, receipt photos, Khata entries, or reminders directly within CoreKit at any time. Uninstalling the app permanently removes all app-private data from your device.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>8. Policy Updates &amp; Contact</h2>
+      <p>
+        Any future changes to this Privacy Policy will be published on this page with an updated effective date. For questions, privacy requests, or support, contact the developer:
+      </p>
+      <p>
+        <strong>Developer:</strong> Kynqrox<br />
+        <strong>Email:</strong> <a href="mailto:Kynqrox@gmail.com">Kynqrox@gmail.com</a>
+      </p>
+    </section>
 
     <footer>
-      &copy; 2026 Kynqrox. All rights reserved.
+      &copy; 2026 Kynqrox &bull; CoreKit (<code>com.kynqrox.corekit</code>) &bull; 100% Offline &amp; Privacy-First
     </footer>
   </main>
 </body>
